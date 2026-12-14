@@ -1,0 +1,5 @@
+# Cloudflare Pages / Workers static assets response headers.
+# Screenshots: cache in browsers for 30 days, serve stale while revalidating.
+# When a screenshot changes, give it a new filename so visitors get it right away.
+/img/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
