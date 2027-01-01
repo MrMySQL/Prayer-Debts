@@ -3166,72 +3166,72 @@
         }
       }
     },
-    "Version 1.0" : {
+    "Version %@" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "الإصدار 1.0"
+            "value" : "الإصدار %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Version 1.0"
+            "value" : "Version %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versión 1.0"
+            "value" : "Versión %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Version 1.0"
+            "value" : "Version %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versione 1.0"
+            "value" : "Versione %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "バージョン 1.0"
+            "value" : "バージョン %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "버전 1.0"
+            "value" : "버전 %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versão 1.0"
+            "value" : "Versão %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Версия 1.0"
+            "value" : "Версия %@"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Версія 1.0"
+            "value" : "Версія %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "版本 1.0"
+            "value" : "版本 %@"
           }
         }
       }
@@ -4234,7 +4234,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du bist zur Qibla ausgerichtet"
+            "value" : "Sie sind zur Qibla ausgerichtet"
           }
         },
         "es" : {
@@ -4444,7 +4444,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Halte dein Telefon flach und fern von Metall und Magneten"
+            "value" : "Halten Sie Ihr Telefon flach und fern von Metall und Magneten"
           }
         },
         "es" : {
@@ -4514,7 +4514,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bewege dein Telefon in Form einer Acht, um den Kompass zu kalibrieren"
+            "value" : "Bewegen Sie Ihr Telefon in Form einer Acht, um den Kompass zu kalibrieren"
           }
         },
         "es" : {
@@ -4584,7 +4584,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Gerät hat keinen Kompass. Finde Norden und drehe dich um diesen Winkel im Uhrzeigersinn."
+            "value" : "Dieses Gerät hat keinen Kompass. Finden Sie Norden und drehen Sie sich um diesen Winkel im Uhrzeigersinn."
           }
         },
         "es" : {
@@ -4724,7 +4724,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Standort wird benötigt, um die Richtung der Qibla zu bestimmen. Er verlässt dein Gerät nie."
+            "value" : "Ihr Standort wird benötigt, um die Richtung der Qibla zu bestimmen. Er verlässt Ihr Gerät nie."
           }
         },
         "es" : {
@@ -4849,6 +4849,76 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打开设置"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رجوع"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atrás"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retour"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indietro"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "戻る"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "뒤로"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назад"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назад"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回"
           }
         }
       }

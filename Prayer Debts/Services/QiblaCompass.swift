@@ -28,10 +28,12 @@ final class QiblaCompass: NSObject, CLLocationManagerDelegate {
     @ObservationIgnored private var heading: Double?
     @ObservationIgnored private var headingError = 0.0
     @ObservationIgnored private var isAligned = false
+    @ObservationIgnored private var hasRetriedHeading = false
 
     /// Setting the delegate makes CoreLocation report the current authorization,
     /// which then either asks for permission or starts the updates.
     func start() {
+        hasRetriedHeading = false
         manager.desiredAccuracy = kCLLocationAccuracyHundredMeters
         manager.headingFilter = 1
         manager.delegate = self
@@ -70,6 +72,13 @@ final class QiblaCompass: NSObject, CLLocationManagerDelegate {
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         guard let location = locations.last, location.horizontalAccuracy >= 0 else { return }
         bearing = Qibla.bearing(from: location.coordinate)
+        // A heading delivered before the first location has no true north, and the next one
+        // only comes once the phone turns. Ask again now that the location is known.
+        if heading == nil, !hasRetriedHeading, CLLocationManager.headingAvailable() {
+            hasRetriedHeading = true
+            manager.stopUpdatingHeading()
+            manager.startUpdatingHeading()
+        }
         refresh()
     }
 

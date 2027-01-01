@@ -5,6 +5,7 @@ import SwiftUI
 struct QiblaDialView<Center: View>: View {
     @Environment(\.themeColors) private var colors
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.layoutDirection) private var layoutDirection
 
     let bearing: Double
     /// Continuous heading in degrees, or `nil` to draw a still dial with north at the top.
@@ -42,6 +43,7 @@ struct QiblaDialView<Center: View>: View {
 
             center
                 .frame(maxWidth: size * 0.62)
+                .environment(\.layoutDirection, layoutDirection)
         }
         .frame(width: size, height: size)
         .overlay(alignment: .top) {
@@ -52,7 +54,7 @@ struct QiblaDialView<Center: View>: View {
                     .offset(y: -32)
             }
         }
-        // Directions in the real world don't mirror in right-to-left languages.
+        // Directions in the real world don't mirror in right-to-left languages; the text does.
         .environment(\.layoutDirection, .leftToRight)
         .animation(.easeOut(duration: 0.2), value: heading)
         .animation(.easeInOut(duration: 0.5), value: isAligned)

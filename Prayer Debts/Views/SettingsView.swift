@@ -14,6 +14,10 @@ struct SettingsView: View {
     @State private var showResetConfirm1 = false
     @State private var showResetConfirm2 = false
 
+    private var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "—"
+    }
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -72,7 +76,7 @@ struct SettingsView: View {
                         sectionHeader("ABOUT")
 
                         VStack(spacing: 4) {
-                            Text("Version 1.0")
+                            Text("Version \(appVersion)")
                                 .font(.system(size: 14))
                                 .foregroundStyle(colors.secondaryText)
                             Text("Made with ikhlas")

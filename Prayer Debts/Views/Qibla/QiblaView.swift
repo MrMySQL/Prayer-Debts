@@ -21,6 +21,7 @@ struct QiblaView: View {
                         Image(systemName: "chevron.backward")
                             .foregroundStyle(colors.primaryText)
                     }
+                    .accessibilityLabel("Back")
                 }
             }
         }
