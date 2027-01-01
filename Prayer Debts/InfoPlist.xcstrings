@@ -1,0 +1,82 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSLocationWhenInUseUsageDescription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts uses your location only to find the direction of the Qibla. It never leaves your device."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يستخدم Prayer Debts موقعك فقط لتحديد اتجاه القبلة. ولا يغادر جهازك أبدًا."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts verwendet Ihren Standort nur, um die Richtung der Qibla zu bestimmen. Er verlässt Ihr Gerät nie."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts usa tu ubicación solo para encontrar la dirección de la alquibla. Nunca sale de tu dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts utilise votre position uniquement pour trouver la direction de la Qibla. Elle ne quitte jamais votre appareil."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts usa la tua posizione solo per trovare la direzione della Qibla. Non lascia mai il tuo dispositivo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debtsは、キブラの方向を調べるためだけに位置情報を使用します。位置情報がデバイスの外に出ることはありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts는 키블라 방향을 찾는 데만 위치를 사용합니다. 위치 정보는 기기를 벗어나지 않습니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O Prayer Debts usa sua localização apenas para encontrar a direção da Qibla. Ela nunca sai do seu dispositivo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts использует геопозицию только для того, чтобы найти направление Киблы. Она никогда не покидает ваше устройство."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts використовує геопозицію лише для того, щоб знайти напрямок Кібли. Вона ніколи не залишає ваш пристрій."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prayer Debts 仅使用您的位置来确定朝拜方向。位置信息绝不会离开您的设备。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}
