@@ -227,12 +227,14 @@ struct RecalculateSheet: View {
     @Environment(\.dismiss) private var dismiss
     let debts: [PrayerDebt]
 
-    @State private var mukallafYear = Calendar.current.component(.year, from: Date()) - 10
-    @State private var startedPrayingYear = Calendar.current.component(.year, from: Date())
+    @State private var mukallafYear = Calendar(identifier: .gregorian).component(.year, from: Date()) - 10
+    @State private var startedPrayingYear = Calendar(identifier: .gregorian).component(.year, from: Date())
     @State private var showConfirm = false
 
+    /// Always Gregorian, like the 1970 start of the list: in the Islamic calendar the
+    /// current year is 1448, which would make the range invalid and crash.
     private var currentYear: Int {
-        Calendar.current.component(.year, from: Date())
+        Calendar(identifier: .gregorian).component(.year, from: Date())
     }
 
     private var yearRange: [Int] {
