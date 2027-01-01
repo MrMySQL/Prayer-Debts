@@ -8,6 +8,7 @@ struct DashboardView: View {
     @Query private var allLogs: [PrayerLog]
 
     @State private var showSettings = false
+    @State private var showQibla = false
 
     private var todayLogs: [PrayerLog] {
         let startOfDay = Calendar.current.startOfDay(for: Date())
@@ -40,9 +41,21 @@ struct DashboardView: View {
                             overallProgress: overallProgress
                         )
                         
-                        // Settings gear
+                        // Qibla compass and settings gear
                         VStack {
                             HStack {
+                                Button {
+                                    showQibla = true
+                                } label: {
+                                    Image(systemName: "location.north.line")
+                                        .font(.system(size: 20))
+                                        .foregroundStyle(colors.secondaryText)
+                                        // Larger tap area without shifting the icon
+                                        .padding(12)
+                                        .contentShape(Rectangle())
+                                        .padding(-12)
+                                }
+                                .accessibilityLabel("Qibla")
                                 Spacer()
                                 Button {
                                     showSettings = true
@@ -83,6 +96,9 @@ struct DashboardView: View {
         }
         .sheet(isPresented: $showSettings) {
             SettingsView()
+        }
+        .sheet(isPresented: $showQibla) {
+            QiblaView()
         }
     }
 

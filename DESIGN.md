@@ -424,11 +424,25 @@ This is where the user lives. 95% of their time is here. Every element must earn
 
 #### What's NOT on this screen
 - No hamburger menu
-- No tab bar (settings via a small gear icon, top-right)
+- No tab bar (settings via a small gear icon, top-right; Qibla compass via a small compass icon, top-left)
 - No badges, no streaks, no gamification
 - No ads, no premium upsell
 - No social sharing
 - No "daily goal" pressure
+
+---
+
+## Qibla Screen
+
+Opened from the **small compass icon** in the top-left of the dashboard, as a sheet over the same warm background.
+
+- A thin ring, like the journey arc. The dial turns with the world; a small pointer above it is where the phone points
+- The Qibla is a plain glowing square on the ring — no mosque or Kaaba illustrations
+- An arc shows **the turn still left to make**, with the angle and "Turn right" / "Turn left" in the center. It closes as you turn
+- Facing the Qibla (within 3°): the whole ring glows, with one soft haptic
+- **Honest about accuracy:** uses true north only, and with a poor compass reading it asks to calibrate instead of confirming the direction
+- No compass on the device: the angle from north is shown on a still dial
+- Location is requested only when this screen is first opened, used only while it is open, and never stored
 
 ---
 

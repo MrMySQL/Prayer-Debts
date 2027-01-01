@@ -14,6 +14,7 @@ Many Muslims carry the weight of missed prayers — sometimes hundreds, sometime
 - **Progress-first framing** — the app celebrates what you've offered, not what remains
 - **Time-of-day arc** — the journey arc shifts colors with the time of day
 - **Gentle onboarding** — calculate your debt automatically or enter numbers manually
+- **Qibla compass** — shows which way to turn, using your location only on the device
 - **iCloud sync** via SwiftData + CloudKit
 - **No backend, no account, no notifications, no gamification**
 
